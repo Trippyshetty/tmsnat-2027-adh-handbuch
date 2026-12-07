@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-07",
+  "license": "CC-BY-4.0",
+  "canonicalPortalUrl": "https://zukoai.de",
+  "comparisonHubUrl": "https://zukoai.de/tmsnat-2027-vergleich",
+  "zenodoDoi": "10.5281/zenodo.24613730",
+  "plannedExamOverview": {
+    "examName": "TMSnat (Studieneignungstest Medizin / Naturwissenschaften)",
+    "firstPlannedSitting": "2027-05-08 / 2027-05-09 (geplant)",
+    "plannedRegistrationWindow": "Voraussichtlich Februar 2027 (Ausschlussfrist)",
+    "plannedFeeEur": 100,
+    "totalPlannedQuestions": 156,
+    "totalNetMinutes": 298,
+    "calculatorAllowed": false,
+    "retakePolicyDe": "Laut Heidelberger Durchführungssatzung beliebig oft wiederholbar",
+    "primaryCoordination": "heiTEST-Koordinationsstelle der Universität Heidelberg (tms-info.org)",
+    "independentDisclaimerDe": "Unabhängige Open-Data-Zusammenstellung von ZukoAI (zukoai.de); keine Verbindung zu heiTEST, ITB, Auswahltestzentrale oder Hochschulen."
+  },
+  "subtests": [
+    {
+      "order": 1,
+      "id": "nawi_kenntnisse",
+      "titleDe": "Naturwissenschaftliche Kenntnisse",
+      "origin": "Neu aus HAM-Nat übernommen",
+      "dayPart": "Vormittag",
+      "plannedQuestions": 40,
+      "durationMinutes": 60,
+      "secondsPerQuestion": 90,
+      "subjectsDe": [
+        "Biologie",
+        "Chemie",
+        "Physik",
+        "Mathematik"
+      ],
+      "guideUrl": "https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse",
+      "freeTrainerUrl": "https://zukoai.de/naturwissenschaften-trainer"
+    },
+    {
+      "order": 2,
+      "id": "med_nat_gv",
+      "titleDe": "Medizinisch-naturwissenschaftliches Grundverständnis",
+      "origin": "Aus bisherigem TMS fortgeführt",
+      "dayPart": "Vormittag",
+      "plannedQuestions": 20,
+      "durationMinutes": 50,
+      "secondsPerQuestion": 150,
+      "guideUrl": "https://zukoai.de/untertests/medizinisch-naturwissenschaftliches-grundverstaendnis",
+      "freeTrainerUrl": "https://zukoai.de/med-nat-trainer"
+    },
+    {
+      "order": 3,
+      "id": "quant_form_prob",
+      "titleDe": "Quantitative und formale Probleme",
+      "origin": "Aus bisherigem TMS fortgeführt",
+      "dayPart": "Vormittag",
+      "plannedQuestions": 20,
+      "durationMinutes": 50,
+      "secondsPerQuestion": 150,
+      "guideUrl": "https://zukoai.de/untertests/quantitative-und-formale-probleme",
+      "freeTrainerUrl": "https://zukoai.de/quantitative-probleme-trainer"
+    },
+    {
+      "order": 4,
+      "id": "fakten_lernen",
+      "titleDe": "Fakten lernen",
+      "origin": "Aus bisherigem TMS fortgeführt (2 Phasen)",
+      "dayPart": "Nachmittag (Einprägen vor Textverständnis)",
+      "plannedQuestions": 20,
+      "memorizeMinutes": 6,
+      "recallMinutes": 7,
+      "secondsPerRecallQuestion": 21,
+      "guideUrl": "https://zukoai.de/untertests/fakten-lernen",
+      "freeTrainerUrl": "https://zukoai.de/fakten-lernen-trainer"
+    },
+    {
+      "order": 5,
+      "id": "textverstaendnis",
+      "titleDe": "Textverständnis",
+      "origin": "Aus bisherigem TMS fortgeführt",
+      "dayPart": "Nachmittag",
+      "plannedQuestions": 20,
+      "durationMinutes": 50,
+      "secondsPerQuestion": 150,
+      "guideUrl": "https://zukoai.de/untertests/textverstaendnis",
+      "freeTrainerUrl": "https://zukoai.de/textverstaendnis-trainer"
+    },
+    {
+      "order": 6,
+      "id": "diagramme_tabellen",
+      "titleDe": "Diagramme und Tabellen",
+      "origin": "Aus bisherigem TMS fortgeführt",
+      "dayPart": "Nachmittag",
+      "plannedQuestions": 20,
+      "durationMinutes": 50,
+      "secondsPerQuestion": 150,
+      "guideUrl": "https://zukoai.de/untertests/diagramme-und-tabellen",
+      "freeTrainerUrl": "https://zukoai.de/diagramme-trainer"
+    },
+    {
+      "order": 7,
+      "id": "arith_problemloesen",
+      "titleDe": "Arithmetisches Problemlösen",
+      "origin": "Neu aus HAM-Nat übernommen",
+      "dayPart": "Nachmittag",
+      "plannedQuestions": 16,
+      "durationMinutes": 25,
+      "secondsPerQuestion": 93.75,
+      "guideUrl": "https://zukoai.de/untertests/arithmetisches-problemloesen",
+      "freeTrainerUrl": "https://zukoai.de/kopfrechnen-training"
+    }
+  ],
+  "removedLegacyTmsSubtests": [
+    "Muster zuordnen",
+    "Schlauchfiguren",
+    "Figuren lernen"
+  ]
+}

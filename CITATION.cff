@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bitte zitiere dieses offene Referenz-Handbuch wie folgt:"
+title: "TMSnat 2027 & Medizinstudium AdH/ZEQ — Offenes Referenz-Handbuch aller 7 Aufgabengruppen und 38 Fakultäten"
+version: "1.0.0"
+doi: "10.5281/zenodo.24613730"
+date-released: "2026-12-07"
+url: "https://zukoai.de/tmsnat-2027-vergleich"
+repository-code: "https://github.com/Trippyshetty/tmsnat-2027-adh-handbuch"
+license: CC-BY-4.0
+authors:
+  - family-names: "Shetty"
+    given-names: "Shashank Narayan"
+    affiliation: "ZukoAI (https://zukoai.de)"
+keywords:
+  - "TMSnat 2027"
+  - "Medizinstudium"
+  - "AdH Rechner"
+  - "Hochschulstart"
+  - "TMS"
+  - "HAM-Nat"
