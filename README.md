@@ -9,7 +9,7 @@
 - **38-Fakultäten AdH- & ZEQ-Gewichtungsrechner:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
 - **Herbst-TMS 2026 Ergebnis-Check (ab 18.12.2026):** [https://zukoai.de/tms-ergebnis-check](https://zukoai.de/tms-ergebnis-check)
 - **Interaktiver TMSnat-Themenkatalog (Bio, Chemie, Physik, Mathe):** [https://zukoai.de/themenkatalog](https://zukoai.de/themenkatalog)
-- **Kostenlose Anki-Decks (.apkg, 180 Karten):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
+- **Kostenlose Anki-Decks (.apkg, 180 Karten):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks) · **AnkiWeb Shared Deck (Code `1865597710`):** [https://ankiweb.net/shared/info/1865597710](https://ankiweb.net/shared/info/1865597710)
 - **Archivierter Wissenschafts-Datensatz (CERN Zenodo DOI):** [`10.5281/zenodo.24613730`](https://doi.org/10.5281/zenodo.24613730)
 
 ---
@@ -40,7 +40,7 @@ Laut heiTEST-Planungsübersicht (Stand: 26.06.2026) umfasst der geplante TMSnat 
 | **Online-Probetag (15 & 70 Aufgaben)** | Kurzsimulation (25 Min.) & Intensivlauf über alle 7 Gruppen | Cookiefrei, 0 € | [zukoai.de/probetag](https://zukoai.de/probetag) |
 | **Alle 7 Untertest-Trainer & 280 Aufgaben** | Zeitgetaktete Browser-Trainer + 280 Einzelaufgaben mit Lösungsweg | Cookiefrei, 0 € | [zukoai.de/tools](https://zukoai.de/tools) |
 | **TMSnat Themenkatalog & Formelsammlung** | Abitur-Checkliste (Bio, Chemie, Physik, Mathe) & Kopfrechen-Formeln | Cookiefrei, 0 € | [zukoai.de/themenkatalog](https://zukoai.de/themenkatalog) |
-| **180 Lernkarten & 4 Anki-Decks (`.apkg`)** | 6 Fachdecks zum Direkt-Download ohne Registrierung | CC-BY-4.0, 0 € | [zukoai.de/anki-decks](https://zukoai.de/anki-decks) |
+| **180 Lernkarten & 4 Anki-Decks (`.apkg` & AnkiWeb)** | 6 Fachdecks zum Direkt-Download + offizielles AnkiWeb-Deck (`1865597710`) | CC-BY-4.0, 0 € | [zukoai.de/anki-decks](https://zukoai.de/anki-decks) · [AnkiWeb](https://ankiweb.net/shared/info/1865597710) |
 
 ---
 
