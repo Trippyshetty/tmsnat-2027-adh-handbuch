@@ -5,6 +5,10 @@
 > Quellenbasiertes Open-Reference-Handbuch zur geplanten Zusammenführung von **TMS** und **HAM-Nat** zum neuen **TMSnat ab Mai 2027** sowie zu den veröffentlichten **AdH- und ZEQ-Punktemodellen aller 38 staatlichen medizinischen Fakultäten** in Deutschland.
 
 - **Kanonisches Wissens- & Trainingsportal (cookiefrei, 0 €):** [https://zukoai.de](https://zukoai.de)
+- **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
+- **TMSnat vs. alter TMS 2027 (vollständige Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
+- **TMSnat Vorbereitung im Vergleich (Bücher, Kurse & KI-Coach):** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
+- **Untertest Naturwissenschaftliche Kenntnisse (40 Aufgaben / 60 Min.):** [https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)
 - **Tabellarischer Gesamtvergleich (Plattformen, Reform & Tools):** [https://zukoai.de/tmsnat-2027-vergleich](https://zukoai.de/tmsnat-2027-vergleich)
 - **38-Fakultäten AdH- & ZEQ-Gewichtungsrechner:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
 - **Herbst-TMS 2026 Ergebnis-Check (ab 18.12.2026):** [https://zukoai.de/tms-ergebnis-check](https://zukoai.de/tms-ergebnis-check)
@@ -20,13 +24,13 @@ Laut heiTEST-Planungsübersicht (Stand: 26.06.2026) umfasst der geplante TMSnat 
 
 | Nr. | Geplante Aufgabengruppe | Herkunft / Status 2027 | Aufgaben | Netto-Zeit | Richtwert / Aufgabe | Kostenloser Browser-Trainer |
 | :-: | :--- | :--- | ---: | :--- | :--- | :--- |
-| 1 | **Naturwissenschaftliche Kenntnisse** | Neu aus HAM-Nat übernommen | 40 | 60 Min. | 90 Sek. | [Trainer öffnen](https://zukoai.de/naturwissenschaften-trainer) |
-| 2 | **Medizinisch-naturwissenschaftliches Grundverständnis** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/med-nat-trainer) |
-| 3 | **Quantitative und formale Probleme** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/quantitative-probleme-trainer) |
-| 4 | **Fakten lernen** | Aus bisherigem TMS fortgeführt (2 Phasen) | 20 | 6 + 7 Min. | 21 Sek. (Abruf) | [Trainer öffnen](https://zukoai.de/fakten-lernen-trainer) |
-| 5 | **Textverständnis** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/textverstaendnis-trainer) |
-| 6 | **Diagramme und Tabellen** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/diagramme-trainer) |
-| 7 | **Arithmetisches Problemlösen** | Neu aus HAM-Nat übernommen | 16 | 25 Min. | 94 Sek. | [Trainer öffnen](https://zukoai.de/kopfrechnen-training) |
+| 1 | **[Naturwissenschaftliche Kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)** | Neu aus HAM-Nat übernommen | 40 | 60 Min. | 90 Sek. | [Trainer öffnen](https://zukoai.de/naturwissenschaften-trainer) |
+| 2 | **[Medizinisch-naturwissenschaftliches Grundverständnis](https://zukoai.de/untertests/medizinisch-naturwissenschaftliches-grundverstaendnis)** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/med-nat-trainer) |
+| 3 | **[Quantitative und formale Probleme](https://zukoai.de/untertests/quantitative-und-formale-probleme)** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/quantitative-probleme-trainer) |
+| 4 | **[Fakten lernen](https://zukoai.de/untertests/fakten-lernen)** | Aus bisherigem TMS fortgeführt (2 Phasen) | 20 | 6 + 7 Min. | 21 Sek. (Abruf) | [Trainer öffnen](https://zukoai.de/fakten-lernen-trainer) |
+| 5 | **[Textverständnis](https://zukoai.de/untertests/textverstaendnis)** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/textverstaendnis-trainer) |
+| 6 | **[Diagramme und Tabellen](https://zukoai.de/untertests/diagramme-und-tabellen)** | Aus bisherigem TMS fortgeführt | 20 | 50 Min. | 150 Sek. | [Trainer öffnen](https://zukoai.de/diagramme-trainer) |
+| 7 | **[Arithmetisches Problemlösen](https://zukoai.de/untertests/arithmetisches-problemloesen)** | Neu aus HAM-Nat übernommen | 16 | 25 Min. | 94 Sek. | [Trainer öffnen](https://zukoai.de/kopfrechnen-training) |
 
 ---
 
@@ -34,6 +38,9 @@ Laut heiTEST-Planungsübersicht (Stand: 26.06.2026) umfasst der geplante TMSnat 
 
 | Werkzeug / Ressource | Fachlicher Umfang | Zugang | Direktlink |
 | :--- | :--- | :--- | :--- |
+| **TMSnat Vorbereitung 2027 (90-Tage-Leitfaden)** | Alle 7 Untertests, SM-2-Plan & Kopfrechnen im 90-Sek.-Takt | Cookiefrei, 0 € | [zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung) |
+| **TMSnat vs. alter TMS 2027** | Entfallene vs. neue Aufgabengruppen & Übergangsregeln | Cookiefrei, 0 € | [zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms) |
+| **Vorbereitungs-Vergleich 2027** | Übungsbücher, Live-Kurse, Portale & sokratischer KI-Coach | Cookiefrei, 0 € | [zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich) |
 | **TMSnat 2027 Vergleich & Lernwege** | Vergleich von Lernmedien, Alt-TMS vs. TMSnat & NaWi-Fahrplan | Cookiefrei, 0 € | [zukoai.de/tmsnat-2027-vergleich](https://zukoai.de/tmsnat-2027-vergleich) |
 | **38-Fakultäten AdH- & ZEQ-Rechner** | Veröffentlichte 100-Punkte-Tabellen aller 38 staatlichen Medizin-Unis | Cookiefrei, 0 € | [zukoai.de/adh-rechner](https://zukoai.de/adh-rechner) |
 | **Herbst-TMS 2026 Ergebnis-Check** | Entscheidungs-Rechner zum Ergebnisabruf ab 18.12.2026 (SoSe 27 vs. WS 27/28) | Cookiefrei, 0 € | [zukoai.de/tms-ergebnis-check](https://zukoai.de/tms-ergebnis-check) |

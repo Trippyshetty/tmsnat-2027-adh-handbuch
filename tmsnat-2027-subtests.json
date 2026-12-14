@@ -1,8 +1,11 @@
 {
-  "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-07",
+  "schemaVersion": "1.1.0",
+  "updatedAt": "2026-12-14",
   "license": "CC-BY-4.0",
   "canonicalPortalUrl": "https://zukoai.de",
+  "preparationGuideUrl": "https://zukoai.de/tmsnat-vorbereitung",
+  "reformMatrixUrl": "https://zukoai.de/tmsnat-vs-tms",
+  "preparationComparisonUrl": "https://zukoai.de/tmsnat-vorbereitung-vergleich",
   "comparisonHubUrl": "https://zukoai.de/tmsnat-2027-vergleich",
   "zenodoDoi": "10.5281/zenodo.24613730",
   "ankiWebSharedDeckUrl": "https://ankiweb.net/shared/info/1865597710",
