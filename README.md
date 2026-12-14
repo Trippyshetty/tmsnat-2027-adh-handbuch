@@ -4,6 +4,7 @@
 
 > Quellenbasiertes Open-Reference-Handbuch zur geplanten Zusammenführung von **TMS** und **HAM-Nat** zum neuen **TMSnat ab Mai 2027** sowie zu den veröffentlichten **AdH- und ZEQ-Punktemodellen aller 38 staatlichen medizinischen Fakultäten** in Deutschland.
 
+- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-adh-handbuch/](https://trippyshetty.github.io/tmsnat-2027-adh-handbuch/)
 - **Kanonisches Wissens- & Trainingsportal (cookiefrei, 0 €):** [https://zukoai.de](https://zukoai.de)
 - **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
 - **TMSnat vs. alter TMS 2027 (vollständige Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
